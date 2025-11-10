@@ -1,0 +1,35 @@
+<!-- <p>faq works!</p> -->
+
+<!-- page banner + breadcrumb -->
+<section class="page-banner d-flex align-items-center justify-content-center">
+  <img [src]= "pageBanner" alt="" class="img-fluid" />
+  <div class="overlay"></div>
+  <div class="page-banner-text">
+    <h1 class="animate__animated animate__zoomIn">{{ bannerTitle }}</h1>
+    <p>{{ bannerSub }}</p>
+  </div>
+  <div class="breadcrumb-wrapper">
+    <div class="breadcrumb animate__animated animate__backInRight">
+      <ng-container *ngFor="let item of breadcrumb; let last = last">
+        <a [routerLink]="item.link">{{ item.label }}</a>
+        <span *ngIf="!last"> ｜ </span>
+      </ng-container>
+    </div>
+  </div>
+</section>
+
+<!-- Q&A area -->
+<section class="faq section-space">
+  <div class="container">
+    <div class="faq-item" *ngFor="let faq of faqs; let i = index">
+      <div class="faq-question" (click)="toggle(i)">
+        <span>Q.</span>
+        <span class="question-text">{{ faq.question }}</span>
+        <span class="symbol">{{ faq.expanded ? '–' : '+' }}</span>
+      </div>
+      <div class="faq-answer" [class.expanded]="faq.expanded">
+        {{ faq.answer }}
+      </div>
+    </div>
+  </div>
+</section>

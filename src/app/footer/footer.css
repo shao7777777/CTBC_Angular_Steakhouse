@@ -1,0 +1,250 @@
+.container {
+  width: 70%;
+}
+
+@media (max-width:1024px) {
+  .container {
+    width: 80%;
+  }
+}
+
+/* footer */
+footer {
+  background: #6F1C11;
+  color: #fff;
+}
+
+footer .container {
+  padding-top: 30px;
+}
+
+footer .logo-link {
+  height: 70px;
+}
+
+footer .img-logo {
+  margin: 0;
+  height: 70px;
+  padding-left: 0;
+}
+
+footer h4 {
+  font-size: 1.2rem;
+  color: #F29B30;
+  padding-bottom: 10px;
+}
+
+.footer-menu {
+  padding-right: 80px;
+}
+
+.footer-menu-style {
+  display: inline-block;
+  list-style: none;
+  padding-left: 0;
+  text-decoration: none;
+}
+
+.footer-menu-style li {
+  padding-bottom: 10px;
+}
+
+.footer-menu-style .link {
+  text-decoration: none;
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+/* 下划線動畫 */
+.footer-menu-style .link::after {
+  content: " ";
+  display: block;
+  width: 0%;
+  height: 2px;
+  background-color: #fff;
+  transition: 0.3s;
+}
+
+.footer-menu-style .link:hover::after {
+  width: 100%;
+}
+
+.footer-contact {
+  font-size: 0.9rem;
+}
+
+.footer-contact p {
+  margin-bottom: 8px;
+}
+
+.footer-contact a {
+  text-decoration: none;
+  color: #fff;
+}
+
+.footer-social {
+  padding-left: 40px;
+}
+
+.footer-social a {
+  color: #fff;
+}
+
+.footer-social .bi {
+  font-size: 1.5rem;
+  margin-right: 10px;
+  margin-left: 5px;
+  transition: 0.3s;
+}
+
+.footer-social .bi:hover {
+  color: #F29B30;
+  transition: 0.3s;
+}
+
+footer .copyright {
+  font-size: 0.9rem;
+}
+
+.copyright {
+  border-top: 1px solid rgb(255, 255, 255, 0.3);
+}
+
+.copyright .container {
+  padding-top: 0;
+}
+
+.copyright p {
+  margin: 0;
+  padding-bottom: 50px;
+  padding-top: 50px;
+}
+
+@media (max-width:1024px) {
+
+  /* 在螢幕大小為1024px時footer col-lg-6 左右分散對齊 */
+  .resize-justify-content {
+    justify-content: space-between;
+  }
+
+  footer .img-logo {
+    height: 70px;
+  }
+
+  .footer-menu {
+    padding-right: 30px;
+  }
+
+  .footer-social {
+    padding-left: 10px;
+  }
+
+  .footer-social .bi {
+    font-size: 1.2rem;
+    margin-right: 5px;
+  }
+
+  .copyright p {
+    padding-bottom: 40px;
+    padding-top: 40px;
+  }
+}
+
+@media (max-width:768px) {
+  .pt20 {
+    padding-top: 20px;
+  }
+
+  /* 在螢幕大小為768px時footer col-lg-6 維持靠左對齊 */
+  .resize-justify-content {
+    justify-content: left;
+  }
+
+  footer .logo-link {
+    height: 60px;
+  }
+
+  footer .img-logo {
+    height: 60px;
+  }
+
+  .footer-menu {
+    padding: 0;
+  }
+
+  .footer-menu-style li {
+    display: inline-block;
+    padding-right: 15px;
+  }
+
+  .footer-menu-style .link {
+    font-size: 0.8rem;
+  }
+
+  .footer-contact {
+    padding: 0;
+    padding-bottom: 20px;
+  }
+
+  .footer-contact p {
+    font-size: 0.8rem;
+  }
+
+  .footer-social {
+    padding-left: 20px;
+  }
+
+  .footer-social i {
+    font-size: 1.2rem;
+  }
+
+  .copyright p {
+    font-size: 0.8rem;
+    padding-bottom: 25px;
+    padding-top: 25px;
+  }
+}
+
+@media (max-width:576px) {
+  footer .container {
+    width: 90%;
+  }
+
+  footer .logo-link {
+    padding-right: 0;
+    height: 50px;
+  }
+
+  footer .img-logo {
+    height: 50px;
+    padding-right: 30px;
+  }
+
+  .footer-menu-style .link {
+    font-size: 0.7rem;
+  }
+
+  .footer-menu-style li {
+    padding-right: 5px;
+  }
+
+  .footer-contact {
+    width: 50%;
+  }
+
+  .footer-contact p {
+    font-size: 0.7rem;
+  }
+
+  .footer-social {
+    padding-left: 5px;
+  }
+
+  .footer-social i {
+    font-size: 1rem;
+  }
+
+  .copyright p {
+    font-size: 0.7rem;
+  }
+}

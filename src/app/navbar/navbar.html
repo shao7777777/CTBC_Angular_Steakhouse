@@ -1,0 +1,63 @@
+<!-- <p>navbar works!</p> -->
+
+<!-- desktop-menu -->
+<section class="desktop-menu desktop-switch" [ngClass]="{ fixed: isFixed }">
+  <div class="bg"></div>
+  <div class="overlay"></div>
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-md-3 align-items-center">
+        <a routerLink="/home">
+          <img src="logo.svg" alt="" class="img-logo scale-up-center" />
+        </a>
+      </div>
+      <div class="col-md-9 d-flex justify-content-end align-items-center">
+        <ul class="desktop-menu-style d-flex align-items-center">
+          <li><a class="link" routerLink="/story" routerLinkActive="router-Link-Active" routerLinkActiveOptions="{ exact: true }">品牌故事</a></li>
+          <li><a class="link" routerLink="/product" routerLinkActive="router-Link-Active" routerLinkActiveOptions="{ exact: true }">商品一覽</a></li>
+          <li><a class="link" routerLink="/news" routerLinkActive="router-Link-Active" routerLinkActiveOptions="{ exact: true }">最新消息</a></li>
+          <li><a class="link" routerLink="/faq" routerLinkActive="router-Link-Active" routerLinkActiveOptions="{ exact: true }">常見問題</a></li>
+          <li><a class="link" routerLink="/contact" routerLinkActive="router-Link-Active" routerLinkActiveOptions="{ exact: true }">聯絡我們</a></li>
+          <li><a class="btn" routerLink="/contact" routerLinkActive="router-Link-Active" routerLinkActiveOptions="{ exact: true }">CONTACT</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- mobile-menu -->
+<section class="mobile-menu mobile-switch" [ngClass]="{ fixed: isFixed }">
+  <div class="bg"></div>
+  <div class="overlay"></div>
+  <div class="container-fluid">
+    <div class="row">
+      <!-- logo -->
+      <div class="col-6 d-flex align-items-center">
+        <a routerLink="/home">
+          <img src="logo.svg" alt="" class="img-logo img-fluid" />
+        </a>
+      </div>
+      <!-- hamburger -->
+      <div class="col-6 d-flex align-items-center justify-content-end">
+        <!-- <a> routerLink 會攔截連結跳轉，加入 href，會讓頁面重新載入，導致 menuOpen 狀態被重設(關閉)！ -->
+        <a class="hamburger-menu" (click)="toggleMenu()" [class.active]="menuOpen">
+          <span></span>
+          <span></span>
+          <span></span>
+        </a>
+      </div>
+    </div>
+    <!-- hamburger-menu -->
+    <div class="mobile-menu-toggle" [class.active]="menuOpen">
+      <ul class="mobile-menu-style">
+        <li><a class="link" routerLink="/story" routerLinkActive="router-Link-Active" routerLinkActiveOptions="{ exact: true }">品牌故事</a></li>
+        <li><a class="link" routerLink="/product" routerLinkActive="router-Link-Active" routerLinkActiveOptions="{ exact: true }">商品一覽</a></li>
+        <li><a class="link" routerLink="/news" routerLinkActive="router-Link-Active" routerLinkActiveOptions="{ exact: true }">最新消息</a></li>
+        <li><a class="link" routerLink="/faq" routerLinkActive="router-Link-Active" routerLinkActiveOptions="{ exact: true }">常見問題</a></li>
+        <li><a class="link" routerLink="/contact" routerLinkActive="router-Link-Active" routerLinkActiveOptions="{ exact: true }">聯絡我們</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<button class="back-to-top" (click)="scrollToTop()" [ngClass]="{ show: isVisible }" >↑</button>

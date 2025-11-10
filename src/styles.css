@@ -1,1 +1,324 @@
 /* You can add global styles to this file, and also import other style files */
+
+/* home banner 輪播 */
+.slide img {
+  width: 100%;
+  height: 750px;
+  /* 固定高度 */
+  object-fit: cover;
+  display: block;
+}
+
+.slide img:hover {
+  cursor: grab;
+}
+
+.slick-prev,
+.slick-next {
+  z-index: 5;
+  width: 50px;
+  height: 50px;
+  background-color: #742f1f;
+  color: white;
+  border-radius: 50%;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.slick-prev {
+  margin-left: 50px;
+}
+
+.slick-next {
+  margin-right: 50px;
+}
+
+.slick-prev:before,
+.slick-next:before {
+  font-size: 24px;
+  color: white;
+  transition: 0.3s;
+}
+
+.slick-prev:hover,
+.slick-next:hover {
+  background-color: #6F1C11;
+}
+
+@media (max-width:1024px) {
+  .slide img {
+    height: 650px;
+  }
+
+  .slick-prev,
+  .slick-next {
+    width: 40px;
+    height: 40px;
+  }
+
+  .slick-prev:before,
+  .slick-next:before {
+    font-size: 20px;
+  }
+}
+
+/* 共用的 css 放在這裡 */
+
+body {
+  font-weight: 400;
+  background-color: #fff6ec;
+  font-family: "Noto Sans TC", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 1px;
+}
+
+.img-fluid {
+  width: 100%;
+  height: auto;
+}
+
+h2 {
+  font-size: 2.3rem;
+  color: #6F1C11;
+  font-weight: bold;
+  margin: 0;
+}
+
+@media (max-width:1024px) {
+  h2 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width:768px) {
+  h2 {
+    font-size: 1.5rem;
+  }
+}
+
+.section-space {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+.img-radius {
+  border-radius: 15px;
+}
+
+.d-flex {
+  display: flex;
+}
+
+/* 垂直置中 */
+.align-items-center {
+  align-items: center;
+}
+
+/* 水平置中 */
+.justify-content-center {
+  justify-content: center;
+}
+
+/* 水平置右 */
+.justify-content-end {
+  justify-content: end;
+}
+
+/* 左右分散對齊 */
+.justify-content-space-between {
+  justify-content: space-between;
+}
+
+
+/* 控制選單的開關 */
+.mobile-switch {
+  display: none;
+}
+
+.mobile-menu-open {
+  display: none;
+}
+
+.desktop-switch {
+  display: block;
+}
+
+@media (max-width:768px) {
+  .mobile-switch {
+    display: block;
+  }
+
+  .desktop-switch {
+    display: none;
+  }
+
+  .mobile-menu-open {
+    display: block;
+  }
+}
+
+
+/* 按鈕 */
+.btn {
+  border: 1px solid #bfbfbf;
+  background: rgb(0, 0, 0, 0);
+  color: #fff;
+  border-radius: 12px;
+  padding: 5px 30px;
+  font-size: 0.6rem;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transition: 0.3s;
+  background: #fff;
+  color: #000;
+  cursor: pointer;
+}
+
+/* pages */
+/* page-banner */
+.page-banner {
+  position: relative;
+  width: 100%;
+  height: 700px;
+  /* 設定圖片要顯示的高度 */
+  overflow: hidden;
+}
+
+.page-banner img {
+  width: 150%;
+  /* 讓圖片撐滿容器 */
+  object-fit: cover;
+  object-position: center center;
+  z-index: 0;
+}
+
+.page-banner .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.2);
+  /* 白色半透明遮罩 */
+  pointer-events: none;
+  z-index: 1;
+}
+
+.page-banner-text {
+  position: absolute;
+  text-align: center;
+  color: #fff;
+  z-index: 2;
+}
+
+.page-banner-text h1 {
+  font-weight: bold;
+  font-size: 3rem;
+}
+
+.page-banner-text p {
+  font-size: 1.2rem;
+  letter-spacing: 3px;
+  margin: 0;
+}
+
+/* 麵包屑選單 */
+.breadcrumb-wrapper {
+  position: absolute;
+  width: 100%;
+  /* 占滿banner */
+  bottom: 0;
+  /* 固定在banner底部 */
+  background-color: rgba(0, 0, 0, 0.2);
+  z-index: 2;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  /* padding: 0 20px; */
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  padding: 10px 0;
+  color: #fff;
+  font-size: 0.8rem;
+  padding-right: 150px;
+}
+
+.breadcrumb span {
+  margin: 0 5px;
+  align-items: start;
+}
+
+.breadcrumb a {
+  color: #fff;
+  text-decoration: none;
+}
+
+/* 下划線動畫 */
+.breadcrumb a::after {
+  content: " ";
+  display: block;
+  width: 0%;
+  height: 1px;
+  background-color: #fff;
+  transition: 0.3s;
+}
+
+.breadcrumb a:hover::after {
+  width: 100%;
+}
+
+@media (max-width:1024px) {
+  .page-banner {
+    height: 600px;
+  }
+
+  .breadcrumb {
+    padding-right: 80px;
+  }
+}
+
+@media (max-width:768px) {
+  .page-banner {
+    height: 500px;
+  }
+
+  .page-banner-text h1 {
+    font-size: 2.8rem;
+  }
+
+  .page-banner-text p {
+    font-size: 1.1rem;
+  }
+
+  .breadcrumb {
+    padding: 7px 0;
+    font-size: 0.7rem;
+    padding-right: 55px;
+  }
+}
+
+@media (max-width:576px) {
+  .page-banner {
+    height: 400px;
+  }
+
+  .page-banner-text h1 {
+    font-size: 2rem;
+  }
+
+  .page-banner-text p {
+    font-size: 0.8rem;
+  }
+
+  .breadcrumb {
+    padding-right: 30px;
+  }
+}
